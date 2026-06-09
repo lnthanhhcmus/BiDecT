@@ -1,6 +1,8 @@
-# [BiDecT]
+# Encoder-Free Bidirectional Decoding with GOP-Based Multimodal Representation for Video Captioning
 
 An Encoder-free Bidirectional Decoder Transformer with GOP-based multimodal representations for video captioning.
+
+The paper is currently under review.
 
 This codebase is developed upon [BTKG](https://github.com/nickchen121/BTKG/tree/main).
 
