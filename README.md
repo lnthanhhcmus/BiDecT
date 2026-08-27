@@ -4,6 +4,8 @@
 
 DiBiDec (Direct Bidirectional Decoder) integrates pre-trained multimodal features (appearance, semantic, and motion) extracted at the Group-of-Pictures (GOP) level directly into a bidirectional Transformer decoder, without an intermediate fusion encoder.
 
+The paper is under review.
+
 This codebase is developed upon [BTKG](https://github.com/nickchen121/BTKG/tree/main).
 
 ## Project Structure
